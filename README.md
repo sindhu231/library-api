@@ -18,7 +18,7 @@ In-Memory Database: Users & books persistence across requests
 
 📁 Project Structure
 
-product-api/
+product-api /
 ├── package.json         
 ├── .gitignore              
 ├── README.md              
